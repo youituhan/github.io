@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>留学プログラム | IAI令和義塾</title>
+    <!-- ファビコン -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- JavaScript -->
+    <script type="text/javascript" src="js/main.js" defer></script>
+    <script type="text/javascript" src="js/top.js" defer></script>
+    <title>留学プログラム | IAI令和義塾</title>
+    <meta
+      name="description"
+      content="IAI令和義塾（日本航空高校通信制サポート校）の留学プログラム紹介ページです。海外での学びや体験を通じて、生徒一人ひとりの成長と夢の実現をサポートします。プログラム内容や参加方法を詳しくご紹介します。"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "IAI令和義塾",
+        "description": "IAI令和義塾（日本航空高校通信制サポート校）の留学プログラム紹介ページ。海外での学びや体験、プログラム内容、参加方法を掲載。",
+        "url": "https://iai-japan.com/study.html",
+        "program": {
+          "@type": "EducationalOccupationalProgram",
+          "name": "留学プログラム",
+          "educationalProgramMode": "InPerson",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "IAI令和義塾"
+          }
+        }
+      }
+    </script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f8f9fa;
+      }
+
+      /* メインコンテンツエリア */
+      #study-abroad-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+      }
+
+      /* ヘッダーセクション */
+      #study-abroad-header {
+        text-align: center;
+        margin-bottom: 3rem;
+        padding: 3rem 2rem;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border-radius: 15px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      #study-abroad-header::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="white" opacity="0.1"/><circle cx="80" cy="40" r="1.5" fill="white" opacity="0.1"/><circle cx="40" cy="80" r="1" fill="white" opacity="0.1"/></svg>');
+        animation: float 20s infinite linear;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateX(-50%) translateY(-50%) rotate(0deg);
+        }
+        100% {
+          transform: translateX(-50%) translateY(-50%) rotate(360deg);
+        }
+      }
+
+      #study-abroad-title {
+        font-size: 3rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+        position: relative;
+        z-index: 1;
+      }
+
+      #study-abroad-subtitle {
+        font-size: 1.3rem;
+        opacity: 0.9;
+        position: relative;
+        z-index: 1;
+      }
+
+      /* 卒業式セクション */
+      #graduation-section {
+        background: white;
+        padding: 3rem;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+      }
+
+      #graduation-title {
+        font-size: 2.2rem;
+        color: #667eea;
+        margin-bottom: 2rem;
+        text-align: center;
+        border-bottom: 3px solid #764ba2;
+        padding-bottom: 1rem;
+      }
+
+      #graduation-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+      }
+
+      #graduation-images {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .graduation-photo {
+        height: 250px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 1.1rem;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      .graduation-photo:hover {
+        transform: scale(1.05);
+      }
+
+      #graduation-photo-1 {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+
+      #graduation-photo-2 {
+        background: linear-gradient(135deg, #764ba2 0%, #f093fb 100%);
+      }
+
+      #graduation-description {
+        padding: 1rem 0;
+      }
+
+      #graduation-main-text {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        margin-bottom: 2rem;
+        color: #555;
+      }
+
+      #graduation-highlights {
+        background: #f8f9fa;
+        padding: 2rem;
+        border-radius: 10px;
+        border-left: 4px solid #667eea;
+      }
+
+      #highlights-title {
+        font-size: 1.3rem;
+        font-weight: bold;
+        color: #667eea;
+        margin-bottom: 1rem;
+      }
+
+      #highlights-list {
+        color: #666;
+        line-height: 1.7;
+      }
+
+      /* セミナー講師セクション */
+      #seminar-section {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+        padding: 3rem;
+        border-radius: 15px;
+        margin-bottom: 3rem;
+      }
+
+      #seminar-title {
+        font-size: 2.2rem;
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      #seminar-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+      }
+
+      #seminar-description {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      #seminar-main-text {
+        font-size: 1.2rem;
+        line-height: 1.8;
+        margin-bottom: 2rem;
+        opacity: 0.95;
+      }
+
+      #seminar-features {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 2rem;
+        border-radius: 10px;
+        backdrop-filter: blur(10px);
+      }
+
+      #features-title {
+        font-size: 1.3rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+      }
+
+      #features-list {
+        opacity: 0.9;
+        line-height: 1.7;
+      }
+
+      #seminar-images {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+
+      .seminar-photo {
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+        font-weight: bold;
+        font-size: 1rem;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s ease;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        overflow: hidden;
+      }
+
+      .seminar-photo:hover {
+        transform: scale(1.05);
+      }
+      .seminar-photo img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+      #seminar-photo-1 {
+        grid-column: 1 / -1;
+        font-size: 1.2rem;
+      }
+      #seminar-photo-1 img {
+        width: 511px;
+        height: 300px;
+        object-fit: cover;
+      }
+      /* 日本語サロンセクション */
+      #salon-section {
+        background: white;
+        padding: 3rem;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+
+      #salon-title {
+        font-size: 2.2rem;
+        color: #fff;
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      #salon-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      .salon-image-card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .salon-image-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .salon-photo {
+        height: auto;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f5576c 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-weight: bold;
+        font-size: 1.1rem;
+        text-align: center;
+      }
+
+      #salon-photo-1 {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+
+      #salon-photo-2 {
+        background: linear-gradient(135deg, #764ba2 0%, #f5576c 100%);
+      }
+
+      #salon-photo-3 {
+        background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+      }
+
+      .salon-caption {
+        padding: 1.5rem;
+        text-align: center;
+        color: #555;
+        font-weight: bold;
+      }
+
+      #salon-description {
+        text-align: center;
+        font-size: 1.1rem;
+        color: #fff;
+        line-height: 1.8;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      /* プログラム特徴セクション */
+      #program-features-section {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 3rem;
+        border-radius: 15px;
+        margin-bottom: 3rem;
+      }
+
+      #features-section-title {
+        font-size: 2.2rem;
+        margin-bottom: 3rem;
+        text-align: center;
+      }
+
+      #program-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+
+      .program-feature {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 2rem;
+        border-radius: 12px;
+        text-align: center;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s ease;
+      }
+
+      .program-feature:hover {
+        transform: translateY(-5px);
+      }
+
+      .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .feature-title {
+        font-size: 1.3rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+      }
+
+      .feature-description {
+        opacity: 0.9;
+        line-height: 1.6;
+      }
+
+      /* お問い合わせセクション */
+      #contact-section {
+        background: white;
+        padding: 3rem;
+        border-radius: 15px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+
+      #contact-title {
+        font-size: 2.2rem;
+        color: #667eea;
+        margin-bottom: 2rem;
+      }
+
+      #contact-description {
+        font-size: 1.1rem;
+        color: #555;
+        margin-bottom: 3rem;
+        line-height: 1.7;
+      }
+
+      #contact-methods {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+      }
+
+      .contact-method {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 2rem;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+
+      .contact-method:hover {
+        transform: translateY(-5px);
+      }
+
+      .contact-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .contact-label {
+        font-size: 1.1rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-value {
+        opacity: 0.9;
+        font-size: 1rem;
+      }
+
+      /* レスポンシブ対応 */
+      @media (max-width: 768px) {
+        #study-abroad-title {
+          font-size: 2.2rem;
+        }
+
+        #graduation-content,
+        #seminar-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        #seminar-images {
+          order: -1;
+        }
+
+        #salon-gallery {
+          grid-template-columns: 1fr;
+        }
+
+        #graduation-section,
+        #seminar-section,
+        #salon-section,
+        #program-features-section,
+        #contact-section {
+          padding: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header_inner">
+        <div class="logo">
+          <div class="logo" onclick="showPage('home')">
+            <a href="index.html"><img src="img/logo.png" alt="ロゴ" width="90" height="90" /></a>
+          </div>
+        </div>
+        <nav class="nav">
+          <ul class="nav_list">
+            <li class="nav_item"><a href="index.html">ホーム</a></li>
+            <li class="nav_item"><a href="index.html#about">学校案内</a></li>
+            <li class="nav_item"><a href="index.html#courses">事業案内</a></li>
+            <li class="nav_item"><a href="index.html#staff">講師紹介</a></li>
+            <li class="nav_item"><a href="index.html#news">ニュース</a></li>
+            <li class="nav_item"><a href="index.html#access">アクセス</a></li>
+            <li class="nav_item"><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="hamburger" id="js-hamburger">
+        <span class="hamburger_border hamburger_border_top"></span>
+        <span class="hamburger_border hamburger_border_center"></span>
+        <span class="hamburger_border hamburger_border_bottom"></span>
+      </div>
+      <div class="black_bg" id="js-black-bg"></div>
+    </header>
+    <div id="study-abroad-container">
+      <!-- ヘッダーセクション -->
+      <section id="study-abroad-header">
+        <h1 id="study-abroad-title">留学プログラム</h1>
+        <p id="study-abroad-subtitle">グローバル人材への第一歩を、私たちと一緒に踏み出しませんか</p>
+      </section>
+
+      <!-- 卒業式セクション -->
+      <!-- <section id="graduation-section">
+        <h2 id="graduation-title">専門学校卒業式の様子</h2>
+        <div id="graduation-content">
+          <div id="graduation-images">
+            <div class="graduation-photo" id="graduation-photo-1">
+              専門学校卒業式<br />
+              ～夢への第一歩～
+            </div>
+            <div class="graduation-photo" id="graduation-photo-2">
+              卒業生の晴れやかな表情<br />
+              ～達成感と未来への希望～
+            </div>
+          </div>
+          <div id="graduation-description">
+            <p id="graduation-main-text">
+              毎年開催される専門学校卒業式では、多くの学生が夢を実現し、新たな人生のステージへと旅立っています。
+              留学プログラムを通じて培った国際感覚と専門知識を活かし、グローバルに活躍する卒業生を数多く輩出しています。
+            </p>
+            <div id="graduation-highlights">
+              <div id="highlights-title">卒業生の主な進路</div>
+              <div id="highlights-list">
+                • 日系企業の海外駐在員として活躍<br />
+                • 外資系企業での国際業務担当<br />
+                • 通訳・翻訳業界でのプロフェッショナル<br />
+                • 国際機関・NGOでの国際協力活動<br />
+                • 起業家として国際ビジネスを展開
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- セミナー講師セクション -->
+      <section id="seminar-section">
+        <h2 id="seminar-title">専門学校卒業式の様子</h2>
+        <div id="seminar-content">
+          <div id="seminar-description">
+            <p id="seminar-main-text">
+              本校の教員陣は、日本語教育のプロフェッショナルとして、海外の日系企業でのセミナー講師も務めています。 実際のビジネス現場での経験を教育に活かし、より実践的な指導を行っています。
+            </p>
+            <div id="seminar-features">
+              <div id="features-title">講師活動の特徴</div>
+              <div id="features-list">
+                • 海外日系企業での実践的セミナー<br />
+                • ビジネス日本語の専門指導<br />
+                • 異文化コミュニケーション研修<br />
+                • 現地スタッフの育成支援<br />
+                • 企業文化の国際展開サポート
+              </div>
+            </div>
+          </div>
+          <div id="seminar-images">
+            <div class="seminar-photo" id="seminar-photo-1">
+              <img src="img/image3.jpeg" alt="" />
+              <p>卒業おめでとう</p>
+            </div>
+            <div class="seminar-photo">
+              <img src="img/image4.jpeg" alt="" />
+              <p>交流セッションその１</p>
+            </div>
+            <div class="seminar-photo">
+              <img src="img/image5.jpeg" alt="" />
+              <p>交流セッションその２</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 上海日本語サロンセクション -->
+      <section id="salon-section">
+        <h2 id="salon-title">上海日本語サロンでの活動</h2>
+        <div id="salon-gallery">
+          <div class="salon-image-card">
+            <div class="salon-photo" id="salon-photo-1">
+              <img src="img/image6.jpeg" alt="" />
+            </div>
+            <div class="salon-caption">日系企業セミナーでの講演</div>
+          </div>
+          <div class="salon-image-card">
+            <div class="salon-photo" id="salon-photo-2">
+              <img src="img/image7.jpeg" alt="" />
+            </div>
+            <div class="salon-caption">活発な意見交換の様子</div>
+          </div>
+          <div class="salon-image-card">
+            <div class="salon-photo" id="salon-photo-3">
+              <img src="img/image8.jpeg" alt="" />
+            </div>
+            <div class="salon-caption">参加者同士の貴重な出会い</div>
+          </div>
+        </div>
+        <p id="salon-description">
+          上海日本語サロンは、現地で働く日本人と中国人スタッフの架け橋となる重要な活動です。 日系企業セミナーを通じて、実際のビジネス現場での課題解決や人材育成に貢献し、
+          学生たちにも貴重な学習機会を提供しています。
+        </p>
+      </section>
+
+      <!-- プログラム特徴セクション -->
+      <!-- <section id="program-features-section">
+        <h2 id="features-section-title">留学プログラムの特徴</h2>
+        <div id="program-features">
+          <div class="program-feature">
+            <div class="feature-icon">🌏</div>
+            <div class="feature-title">実践的な国際経験</div>
+            <div class="feature-description">座学だけでなく、実際のビジネス現場での体験を通じて、真の国際感覚を身につけます</div>
+          </div>
+          <div class="program-feature">
+            <div class="feature-icon">👨‍🏫</div>
+            <div class="feature-title">経験豊富な講師陣</div>
+            <div class="feature-description">海外での実務経験を持つ講師陣が、実践的な指導を行います</div>
+          </div>
+          <div class="program-feature">
+            <div class="feature-icon">🤝</div>
+            <div class="feature-title">現地企業との連携</div>
+            <div class="feature-description">日系企業とのパートナーシップにより、インターンシップや就職支援も充実</div>
+          </div>
+          <div class="program-feature">
+            <div class="feature-icon">🎓</div>
+            <div class="feature-title">卒業後のサポート</div>
+            <div class="feature-description">卒業後も継続的なキャリアサポートで、長期的な成長をお手伝いします</div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- お問い合わせセクション -->
+      <!-- <section id="contact-section">
+        <h2 id="contact-title">留学プログラムに関するお問い合わせ</h2>
+        <p id="contact-description">
+          留学に関するご質問やご相談は、下記までお気軽にお問い合わせください。<br />
+          個別相談会も随時開催しております。
+        </p>
+
+        <div id="contact-methods">
+          <div class="contact-method">
+            <div class="contact-icon">📞</div>
+            <div class="contact-label">お電話でのお問い合わせ</div>
+            <div class="contact-value">047-123-4567<br />平日 9:00-18:00</div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-icon">📧</div>
+            <div class="contact-label">メールでのお問い合わせ</div>
+            <div class="contact-value">kobori0209@gmail.com<br />24時間受付</div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-icon">📍</div>
+            <div class="contact-label">学校所在地</div>
+            <div class="contact-value">〒271-0094<br />千葉県松戸市上矢切1631-6</div>
+          </div>
+        </div>
+      </section> -->
+      <!-- Footer -->
+    </div>
+    <button id="scrollToTop" aria-label="ページトップへ戻る"></button>
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 IAI令和義塾 - 株式会社アイエーアイ. All rights reserved.</p>
+        <!-- <p>学校法人日本航空学園教育連携 | 顧問弁護士: 野平匡邦 | 会計: 落合公認会計士事務所</p> -->
+      </div>
+    </footer>
+  </body>
+</html>

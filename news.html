@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IAI令和義塾 - 日本航空高校通信制サポート校</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/slick-theme.css" />
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/top.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script type="text/javascript" src="js/slick.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+  </head>
+  <body id="news">
+    <header class="header">
+      <div class="header_inner">
+        <div class="logo">
+          <div class="logo" onclick="showPage('home')">
+            <a href="index.html"><img src="img/logo.png" alt="ロゴ" width="90" height="90" /></a>
+          </div>
+        </div>
+
+        <nav class="nav">
+          <ul class="nav_list">
+            <li class="nav_item"><a href="index.html">ホーム</a></li>
+            <li class="nav_item"><a href="index.html#about">学校案内</a></li>
+            <li class="nav_item"><a href="index.html#courses">事業案内</a></li>
+            <li class="nav_item"><a href="index.html#staff">講師紹介</a></li>
+            <li class="nav_item"><a href="index.html#news">ニュース</a></li>
+            <li class="nav_item"><a href="index.html#access">アクセス</a></li>
+            <li class="nav_item"><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="hamburger" id="js-hamburger">
+        <span class="hamburger_border hamburger_border_top"></span>
+        <span class="hamburger_border hamburger_border_center"></span>
+        <span class="hamburger_border hamburger_border_bottom"></span>
+      </div>
+      <div class="black_bg" id="js-black-bg"></div>
+    </header>
+
+    <main>
+      <div class="breadcrumb">
+        <div class="container">
+          <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li>></li>
+            <li>ニュース一覧</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container">
+        <div class="page-title">
+          <h1>ニュース一覧</h1>
+          <p>IAI令和義塾の最新情報をお届けします</p>
+        </div>
+
+        <div class="featured-news">
+          <h2>重要なお知らせ</h2>
+          <div class="featured-item">
+            <div class="featured-date">2025.06.15</div>
+            <div class="featured-title">新年度入学案内を開始いたします</div>
+          </div>
+          <div class="featured-item">
+            <div class="featured-date">2025.06.10</div>
+            <div class="featured-title">メタバース工学科新設のお知らせ</div>
+          </div>
+          <div class="featured-item">
+            <div class="featured-date">2025.06.05</div>
+            <div class="featured-title">元全日空客室乗務員による特別セミナー開催</div>
+          </div>
+        </div>
+
+        <div class="news-filter">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">すべて</button>
+            <button class="filter-btn" data-category="important">重要</button>
+            <button class="filter-btn" data-category="event">イベント</button>
+            <button class="filter-btn" data-category="admission">入学案内</button>
+            <button class="filter-btn" data-category="news">お知らせ</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="newsGrid">
+          <article class="news-card" data-category="admission">
+            <div class="news-image">📚 入学案内</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.06.15</span>
+                <span class="news-category admission">入学案内</span>
+              </div>
+              <h3 class="news-title">新年度入学案内を開始いたします</h3>
+              <p class="news-excerpt">2025年度新入生の募集を開始いたします。各学科の詳細な情報や入学までの流れについてご案内いたします。個別相談会も随時開催しております。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="important">
+            <div class="news-image">🚀 新学科</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.06.10</span>
+                <span class="news-category important">重要</span>
+              </div>
+              <h3 class="news-title">メタバース工学科を新設いたします</h3>
+              <p class="news-excerpt">DX・IT技術の発展に対応し、メタバース工学科を新設いたします。最新の技術を学べる環境を提供し、未来を創る力を養成します。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="event">
+            <div class="news-image">✈️ セミナー</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.06.05</span>
+                <span class="news-category event">イベント</span>
+              </div>
+              <h3 class="news-title">元全日空客室乗務員による特別セミナー</h3>
+              <p class="news-excerpt">元全日空客室乗務員による特別セミナーを開催いたします。航空業界への就職を目指す方必見の内容となっております。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="news">
+            <div class="news-image">💼 キャリア</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.05.28</span>
+                <span class="news-category">お知らせ</span>
+              </div>
+              <h3 class="news-title">キャリアデザイン講座開講のお知らせ</h3>
+              <p class="news-excerpt">将来のキャリアプランを明確にし、目標達成のための具体的なステップを学ぶキャリアデザイン講座を開講いたします。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="news">
+            <div class="news-image">🌟 マナー</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.05.20</span>
+                <span class="news-category">お知らせ</span>
+              </div>
+              <h3 class="news-title">ビジネスマナー研修プログラム開始</h3>
+              <p class="news-excerpt">社会人として必要なビジネスマナーを身につけ、就職活動に活かすための研修プログラムを開始いたします。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="news">
+            <div class="news-image">💻 オンライン</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.05.15</span>
+                <span class="news-category">お知らせ</span>
+              </div>
+              <h3 class="news-title">オンライン授業システム強化のお知らせ</h3>
+              <p class="news-excerpt">個別・少人数制のオンライン授業システムを強化し、より充実した学習環境を提供いたします。PC・スマホ対応で学習がさらに便利になります。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="event">
+            <div class="news-image">🌍 国際交流</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.05.10</span>
+                <span class="news-category event">イベント</span>
+              </div>
+              <h3 class="news-title">国際文化交流イベント開催</h3>
+              <p class="news-excerpt">多国籍の学生との語学文化交流イベントを開催いたします。グローバルな視野を広げる絶好の機会です。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="news">
+            <div class="news-image">🏢 企業研修</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.05.01</span>
+                <span class="news-category">お知らせ</span>
+              </div>
+              <h3 class="news-title">企業向け研修プログラム拡充</h3>
+              <p class="news-excerpt">入管申請支援、外国人材教育、地域活性化、業務効率化など、企業向けの研修プログラムを拡充いたします。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="admission">
+            <div class="news-image">🎓 進路指導</div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">2025.04.25</span>
+                <span class="news-category admission">入学案内</span>
+              </div>
+              <h3 class="news-title">進路指導体制の充実について</h3>
+              <p class="news-excerpt">一人ひとりの夢実現をサポートするため、進路指導体制をさらに充実させました。個別相談対応で丁寧にサポートいたします。</p>
+              <a href="#" class="read-more">詳細を見る →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pagination">
+          <a href="#" class="page-btn active">1</a>
+          <a href="#" class="page-btn">2</a>
+          <a href="#" class="page-btn">3</a>
+          <a href="#" class="page-btn">次へ</a>
+        </div>
+      </div>
+    </main>
+    <button id="scrollToTop" aria-label="ページトップへ戻る"></button>
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 IAI令和義塾. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // フィルター機能
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const newsCards = document.querySelectorAll(".news-card");
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          // アクティブなボタンを更新
+          filterButtons.forEach((btn) => btn.classList.remove("active"));
+          button.classList.add("active");
+
+          const category = button.dataset.category;
+
+          // ニュースカードの表示/非表示を切り替え
+          newsCards.forEach((card) => {
+            if (category === "all" || card.dataset.category === category) {
+              card.style.display = "block";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // ページネーション機能（簡易版）
+      const pageButtons = document.querySelectorAll(".page-btn");
+      pageButtons.forEach((button) => {
+        button.addEventListener("click", (e) => {
+          e.preventDefault();
+
+          // 数字のページボタンのみアクティブ状態を切り替え
+          if (!isNaN(button.textContent)) {
+            pageButtons.forEach((btn) => {
+              if (!isNaN(btn.textContent)) {
+                btn.classList.remove("active");
+              }
+            });
+            button.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

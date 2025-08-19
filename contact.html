@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>お問い合わせ｜IAI令和義塾 - 日本航空高校通信制サポート校</title>
+    <meta name="description" content="IAI令和義塾（日本航空高校通信制サポート校）へのお問い合わせはこちらから。入学相談、資料請求、学習サポート、転入・編入のご相談などお気軽にご連絡ください。" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "お問い合わせ",
+        "url": "https://iai-japan.com/contact.html",
+        "about": "IAI令和義塾（日本航空高校通信制サポート校）へのお問い合わせページ"
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/slick-theme.css" />
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/top.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script type="text/javascript" src="js/slick.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <!-- ファビコン -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+  </head>
+  <body id="content">
+    <header class="header">
+      <div class="header_inner">
+        <div class="logo">
+          <div class="logo" onclick="showPage('home')">
+            <a href="index.html"><img src="img/logo.png" alt="ロゴ" width="90" height="90" /></a>
+          </div>
+        </div>
+        <nav class="nav">
+          <ul class="nav_list">
+            <li class="nav_item"><a href="index.html">ホーム</a></li>
+            <li class="nav_item"><a href="index.html#about">学校案内</a></li>
+            <li class="nav_item"><a href="index.html#courses">事業案内</a></li>
+            <li class="nav_item"><a href="index.html#staff">講師紹介</a></li>
+            <li class="nav_item"><a href="index.html#news">ニュース</a></li>
+            <li class="nav_item"><a href="index.html#access">アクセス</a></li>
+            <li class="nav_item"><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="breadcrumb">
+        <div class="container">
+          <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li>></li>
+            <li>お問い合わせ</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hamburger" id="js-hamburger">
+        <span class="hamburger_border hamburger_border_top"></span>
+        <span class="hamburger_border hamburger_border_center"></span>
+        <span class="hamburger_border hamburger_border_bottom"></span>
+      </div>
+      <div class="black_bg" id="js-black-bg"></div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="page-title">
+          <h1>お問い合わせ</h1>
+          <p>ご質問・ご相談がございましたら、お気軽にお問い合わせください</p>
+        </div>
+
+        <div class="section">
+          <h2>お問い合わせ項目</h2>
+          <div class="inquiry-types">
+            <div class="inquiry-card">
+              <h3>入学相談</h3>
+              <p>各学科の詳細、入学手続き、学費について</p>
+            </div>
+            <div class="inquiry-card">
+              <h3>航空業界就職相談</h3>
+              <p>客室乗務員、航空業界への就職支援について</p>
+            </div>
+            <div class="inquiry-card">
+              <h3>メタバース・DX教育</h3>
+              <p>最新技術教育、オンライン授業について</p>
+            </div>
+            <div class="inquiry-card">
+              <h3>留学生サポート</h3>
+              <p>入管申請支援、日本語教育について</p>
+            </div>
+            <div class="inquiry-card">
+              <h3>企業研修</h3>
+              <p>業務効率化、人材育成研修について</p>
+            </div>
+            <div class="inquiry-card">
+              <h3>その他</h3>
+              <p>上記以外のご質問・ご相談</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h2>お問い合わせフォーム</h2>
+          <div class="contact-grid">
+            <div class="contact-form">
+              <form id="contactForm" method="post" action="contact.php">
+                <div class="form-group">
+                  <label for="name">お名前<span class="required">*</span></label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">メールアドレス<span class="required">*</span></label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">電話番号</label>
+                  <input type="tel" id="phone" name="phone" />
+                </div>
+
+                <div class="form-group">
+                  <label for="inquiry-type">お問い合わせ種別<span class="required">*</span></label>
+                  <select id="inquiry-type" name="inquiry-type" required>
+                    <option value="">選択してください</option>
+                    <option value="admission">入学相談</option>
+                    <option value="aviation">航空業界就職相談</option>
+                    <option value="metaverse">メタバース・DX教育</option>
+                    <option value="international">留学生サポート</option>
+                    <option value="corporate">企業研修</option>
+                    <option value="other">その他</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="subject">件名<span class="required">*</span></label>
+                  <input type="text" id="subject" name="subject" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="message">お問い合わせ内容<span class="required">*</span></label>
+                  <textarea id="message" name="message" placeholder="詳細なご質問・ご相談内容をご記入ください" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">送信する</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="section" style="background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%)">
+          <h2>よくあるご質問</h2>
+          <div style="display: grid; gap: 1rem">
+            <details style="background: white; padding: 1rem; border-radius: 5px; border-left: 4px solid #3498db">
+              <summary style="font-weight: bold; cursor: pointer; margin-bottom: 0.5rem">Q. 入学時期はいつですか？</summary>
+              <p>A. 4月と10月の年2回入学時期を設けています。個別相談により随時入学も可能です。</p>
+            </details>
+
+            <details style="background: white; padding: 1rem; border-radius: 5px; border-left: 4px solid #3498db">
+              <summary style="font-weight: bold; cursor: pointer; margin-bottom: 0.5rem">Q. オンライン授業は可能ですか？</summary>
+              <p>A. はい、PC・スマホ対応のオンライン授業を提供しています。個別指導・少人数制で丁寧にサポートします。</p>
+            </details>
+
+            <details style="background: white; padding: 1rem; border-radius: 5px; border-left: 4px solid #3498db">
+              <summary style="font-weight: bold; cursor: pointer; margin-bottom: 0.5rem">Q. 留学生のサポートはありますか？</summary>
+              <p>A. 入管申請支援、日本語教育、文化理解促進、就職活動支援まで総合的にサポートいたします。</p>
+            </details>
+
+            <!-- <details style="background: white; padding: 1rem; border-radius: 5px; border-left: 4px solid #3498db">
+              <summary style="font-weight: bold; cursor: pointer; margin-bottom: 0.5rem">Q. 航空業界への就職実績はありますか？</summary>
+              <p>A. 元全日空国際線客室乗務員による実践的な指導で、多くの卒業生が航空業界で活躍しています。</p>
+            </details> -->
+          </div>
+        </div>
+      </div>
+    </main>
+    <button id="scrollToTop" aria-label="ページトップへ戻る"></button>
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 IAI令和義塾. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>民事・商事法律相談｜法律事務所</title>
+    <meta
+      name="description"
+      content="民事・商事法律相談なら法律事務所へ。契約書トラブル、債権回収、取引先との紛争、企業間交渉など、豊富な実務経験をもとに迅速かつ的確な解決策をご提案します。初回相談も承ります。"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- ファビコン -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+    <!-- JavaScript -->
+    <script type="text/javascript" src="js/main.js" defer></script>
+    <script type="text/javascript" src="js/top.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "法律事務所",
+        "serviceType": "民事・商事法律相談",
+        "areaServed": "Japan",
+        "description": "民事・商事法律相談なら法律事務所へ。契約書トラブル、債権回収、取引先との紛争、企業間交渉など、豊富な実務経験をもとに迅速かつ的確な解決策をご提案します。",
+        "url": "https://iai-japan.com/lawyer.html"
+      }
+    </script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background-color: #f8f9fa;
+      }
+
+      /* メインコンテンツエリア */
+      #main-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+      }
+
+      /* ヘッダーセクション */
+      #consultation-header {
+        text-align: center;
+        margin-bottom: 3rem;
+        padding: 2rem;
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        color: white;
+        border-radius: 10px;
+      }
+
+      #main-title {
+        font-size: 2.5rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+      }
+
+      #subtitle {
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+
+      /* サービス概要セクション */
+      #service-overview {
+        background: white;
+        padding: 3rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+      }
+
+      #overview-title {
+        font-size: 2rem;
+        color: #1e3c72;
+        margin-bottom: 2rem;
+        text-align: center;
+        border-bottom: 3px solid #2a5298;
+        padding-bottom: 1rem;
+      }
+
+      #overview-text {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        text-align: justify;
+        margin-bottom: 2rem;
+      }
+
+      #overview-highlights {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .highlight-item {
+        background: #f8f9fa;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border-left: 4px solid #2a5298;
+      }
+
+      .highlight-title {
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+      }
+
+      .highlight-description {
+        color: #555;
+      }
+
+      /* 取扱分野セクション */
+      #practice-areas {
+        margin-bottom: 3rem;
+      }
+
+      #practice-title {
+        font-size: 2rem;
+        color: #1e3c72;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      #areas-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+      }
+
+      .area-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+
+      .area-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .area-icon {
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      .area-name {
+        font-size: 1.3rem;
+        font-weight: bold;
+        color: #1e3c72;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      .area-description {
+        color: #555;
+        line-height: 1.7;
+        flex: 1;
+      }
+
+      .area-examples {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid #eee;
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      /* プロフィールセクション */
+      #consultant-profile {
+        background: white;
+        padding: 3rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+      }
+
+      #profile-title {
+        font-size: 2rem;
+        color: #1e3c72;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      #profile-info {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        gap: 3rem;
+        align-items: start;
+      }
+
+      #profile-photo {
+        width: 200px;
+        height: 250px;
+        border-radius: 10px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      #profile-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      #photo-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.7);
+        color: white;
+        padding: 0.5rem;
+        font-size: 0.8rem;
+        text-align: center;
+      }
+
+      #profile-details {
+        display: flex;
+        flex-direction: column;
+      }
+
+      #consultant-name {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 0.5rem;
+      }
+
+      #consultant-credentials {
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 1rem;
+      }
+
+      #consultant-background {
+        line-height: 1.8;
+        color: #555;
+        margin-bottom: 1.5rem;
+        text-align: left;
+      }
+
+      #consultant-expertise {
+        background: #f8f9fa;
+        padding: 1.5rem;
+        border-radius: 8px;
+        border-left: 4px solid #2a5298;
+        text-align: left;
+      }
+
+      #expertise-title {
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 1rem;
+      }
+
+      #expertise-list {
+        color: #555;
+        line-height: 1.7;
+      }
+
+      /* メディア掲載セクション */
+      #media-section {
+        background: white;
+        padding: 3rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+      }
+
+      #media-title {
+        font-size: 2rem;
+        color: #1e3c72;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      .media-item {
+        background: #f8f9fa;
+        padding: 2rem;
+        border-radius: 8px;
+        border-left: 4px solid #2a5298;
+        margin-bottom: 1.5rem;
+      }
+
+      .media-name {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 0.5rem;
+      }
+
+      .media-description {
+        color: #555;
+        line-height: 1.7;
+        text-align: left;
+      }
+
+      /* 相談の流れセクション */
+      #consultation-flow {
+        background: white;
+        padding: 3rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        margin-bottom: 3rem;
+      }
+
+      #flow-title {
+        font-size: 2rem;
+        color: #1e3c72;
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      #flow-steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .flow-step {
+        text-align: center;
+        padding: 2rem;
+        background: #f8f9fa;
+        border-radius: 10px;
+        position: relative;
+      }
+
+      .step-number {
+        width: 50px;
+        height: 50px;
+        background: #2a5298;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin: 0 auto 1rem;
+      }
+
+      .step-title {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: #1e3c72;
+        margin-bottom: 1rem;
+      }
+
+      .step-description {
+        color: #555;
+        line-height: 1.6;
+      }
+
+      /* お問い合わせセクション */
+      #contact-section {
+        background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+        color: white;
+        padding: 3rem;
+        border-radius: 10px;
+        text-align: center;
+      }
+
+      #contact-title {
+        font-size: 2rem;
+        margin-bottom: 1.5rem;
+      }
+
+      #contact-description {
+        font-size: 1.1rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+      }
+
+      #contact-info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .contact-method {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 1.5rem;
+        border-radius: 8px;
+        backdrop-filter: blur(10px);
+      }
+
+      .contact-icon {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+      }
+
+      .contact-label {
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-value {
+        opacity: 0.9;
+      }
+
+      /* レスポンシブ対応 */
+      @media (max-width: 768px) {
+        #main-title {
+          font-size: 2rem;
+        }
+
+        #lawyer-info {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+        #profile-info {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        #profile-photo {
+          margin: 0 auto;
+        }
+
+        #lawyer-photo {
+          margin: 0 auto;
+        }
+
+        #service-overview,
+        #consultant-profile,
+        #lawyer-profile,
+        #consultation-flow {
+          padding: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header_inner">
+        <div class="logo">
+          <div class="logo" onclick="showPage('home')">
+            <a href="index.html"><img src="img/logo.png" alt="ロゴ" width="90" height="90" /></a>
+          </div>
+        </div>
+        <nav class="nav">
+          <ul class="nav_list">
+            <li class="nav_item"><a href="index.html">ホーム</a></li>
+            <li class="nav_item"><a href="index.html#about">学校案内</a></li>
+            <li class="nav_item"><a href="index.html#courses">事業案内</a></li>
+            <li class="nav_item"><a href="index.html#staff">講師紹介</a></li>
+            <li class="nav_item"><a href="index.html#news">ニュース</a></li>
+            <li class="nav_item"><a href="index.html#access">アクセス</a></li>
+            <li class="nav_item"><a href="contact.html">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="hamburger" id="js-hamburger">
+        <span class="hamburger_border hamburger_border_top"></span>
+        <span class="hamburger_border hamburger_border_center"></span>
+        <span class="hamburger_border hamburger_border_bottom"></span>
+      </div>
+      <div class="black_bg" id="js-black-bg"></div>
+    </header>
+
+    <div id="main-container">
+      <!-- ヘッダーセクション -->
+      <section id="consultation-header">
+        <h1 id="main-title">民事・商事法律相談</h1>
+        <p id="subtitle">あなたの権利を守り、最適な解決策を提案いたします</p>
+      </section>
+
+      <!-- サービス概要セクション -->
+      <section id="service-overview">
+        <h2 id="overview-title">法律相談サービスについて</h2>
+        <p id="overview-text">
+          当事務所では、個人から企業まで幅広いクライアント様の法的問題に対し、豊富な経験と専門知識を活かして最適な解決策を提案いたします。
+          民事事件から商事事件まで、複雑な法律問題についても丁寧にサポートし、お客様の利益を最優先に考えた法的サービスを提供しております。 初回相談は無料で承っており、お気軽にご相談いただけます。
+        </p>
+
+        <div id="overview-highlights">
+          <div class="highlight-item">
+            <div class="highlight-title">豊富な実績</div>
+            <div class="highlight-description">20年以上の経験を持つ弁護士が、数多くの案件を成功に導いてきました。</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-title">初回相談無料</div>
+            <div class="highlight-description">お客様の負担を軽減するため、初回の法律相談は無料で承っております。</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-title">迅速な対応</div>
+            <div class="highlight-description">緊急性の高い案件にも迅速に対応し、お客様の不安を解消いたします。</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 取扱分野セクション -->
+      <section id="practice-areas">
+        <h2 id="practice-title">主な取扱分野</h2>
+        <div id="areas-grid">
+          <div class="area-card">
+            <div class="area-icon">⚖️</div>
+            <h3 class="area-name">民事訴訟</h3>
+            <div class="area-description">
+              契約紛争、損害賠償請求、不法行為など、民事上の争いに関する訴訟手続きを代理いたします。 お客様の正当な権利を守るため、戦略的なアプローチで問題解決に取り組みます。
+            </div>
+            <div class="area-examples">例：契約違反、債権回収、交通事故、医療過誤など</div>
+          </div>
+          <!-- <div class="area-card">
+            <div class="area-icon">👨‍👩‍👧‍👦</div>
+            <h3 class="area-name">家事事件</h3>
+            <div class="area-description">
+              離婚、相続、親権など、家族に関わる法的問題について、お客様の心情に寄り添いながら適切なサポートを行います。 プライベートな問題についても、守秘義務を徹底し安心してご相談いただけます。
+            </div>
+            <div class="area-examples">例：離婚調停、財産分与、相続手続き、成年後見など</div>
+          </div> -->
+          <div class="area-card">
+            <div class="area-icon">🏢</div>
+            <h3 class="area-name">企業法務</h3>
+            <div class="area-description">
+              会社設立、契約書作成・レビュー、コンプライアンス対応など、企業活動に関わる法的サポートを提供いたします。 リスクを未然に防ぎ、健全な企業運営をサポートします。
+            </div>
+            <div class="area-examples">例：会社設立、契約書審査、労働問題、知的財産権など</div>
+          </div>
+
+          <div class="area-card">
+            <div class="area-icon">🏠</div>
+            <h3 class="area-name">不動産問題</h3>
+            <div class="area-description">不動産売買、賃貸借契約、境界紛争、建築紛争など、不動産に関するトラブルの解決をサポートいたします。 複雑な権利関係も整理し、適切な解決策を提案します。</div>
+            <div class="area-examples">例：売買契約、賃貸トラブル、境界争い、建築瑕疵など</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- プロフィールセクション -->
+      <section id="consultant-profile">
+        <h2 id="profile-title">コンサルタント紹介</h2>
+        <div id="profile-info">
+          <div id="profile-photo">
+            <img src="img/ooji.jpg?0814" alt="プロフィール写真" />
+            <div id="photo-caption">※COMPANYTANK 掲載</div>
+          </div>
+          <div id="profile-details">
+            <p id="consultant-credentials">法務コンサルタント・ビジネスアドバイザー</p>
+            <div id="consultant-background">
+              多岐にわたる法的問題の解決支援を行う法務コンサルタントとして活動しております。 企業法務から個人の法的問題まで、幅広い分野でクライアント様をサポート。
+              特に家事事件（離婚、相続、親権問題など）においては、お客様の心情に寄り添いながら適切な解決策を提案することを得意としております。
+              ビジネス分野では中小企業の経営課題解決にも携わり、法的リスク管理から事業戦略まで総合的にアドバイスを提供しています。
+            </div>
+            <div id="consultant-expertise">
+              <div id="expertise-title">主な取扱業務・専門分野</div>
+              <div id="expertise-list">
+                • 企業法務・コンプライアンス<br />
+                • 契約書作成・レビュー<br />
+                • 家事事件（離婚・相続・親権等）の解決支援<br />
+                • 中小企業の経営課題解決<br />
+                • ビジネス戦略・事業計画策定<br />
+                • 法的リスク管理・予防法務
+              </div>
+            </div>
+
+            <div class="media-item" style="margin-top: 2rem">
+              <!-- <div class="media-name">躍進企業応援マガジン COMPANYTANK 掲載</div> -->
+              <div class="media-description">
+                「挑戦する人」を応援するビジネス情報誌「COMPANYTANK」にてインタビューを受けました。日本留学、外国人材の就労、中小企業のサポート、
+                事業運営におけるリスク管理の重要性など、国際的な視点を活かした取り組みや今後の展望についてもお話しさせていただきました。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- 相談の流れセクション -->
+      <section id="consultation-flow">
+        <h2 id="flow-title">ご相談の流れ</h2>
+        <div id="flow-steps">
+          <div class="flow-step">
+            <div class="step-number">1</div>
+            <h4 class="step-title">お問い合わせ</h4>
+            <p class="step-description">お電話またはメールにてお気軽にお問い合わせください。 初回相談の日時を調整いたします。</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="step-number">2</div>
+            <h4 class="step-title">初回相談</h4>
+            <p class="step-description">詳細な状況をお聞きし、法的問題を整理いたします。 初回相談は無料で承っております。</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="step-number">3</div>
+            <h4 class="step-title">方針決定</h4>
+            <p class="step-description">お客様のご希望を踏まえ、最適な解決方針を ご提案いたします。</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="step-number">4</div>
+            <h4 class="step-title">解決に向けて</h4>
+            <p class="step-description">正式にご依頼いただいた後、迅速に問題解決に 向けて行動を開始いたします。</p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <button id="scrollToTop" aria-label="ページトップへ戻る"></button>
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 IAI令和義塾 - 株式会社アイエーアイ. All rights reserved.</p>
+        <!-- <p>学校法人日本航空学園教育連携 | 顧問弁護士: 野平匡邦 | 会計: 落合公認会計士事務所</p> -->
+      </div>
+    </footer>
+  </body>
+</html>
